@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lucky's 2026 Archive: the year I shipped</title>
+<meta name="description" content="A personal archive of 2026: Kavach, Tool A, AapdaSync, and a month of asking.">
+<style>
+:root{--bg:#0b0e14;--card:#131826;--ink:#e8ecf4;--dim:#9aa6bd;--accent:#f0a13c;--line:#232a3d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,'Segoe UI',Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--dim);margin-top:14px;max-width:560px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px}
+.stat b{display:block;font-size:22px;color:var(--accent)}
+.stat span{font-size:13px;color:var(--dim)}
+h2{font-size:22px;margin:52px 0 18px;letter-spacing:-.01em}
+.tl-item{display:flex;gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.tl-date{min-width:96px;color:var(--accent);font-family:ui-monospace,monospace;font-size:13px;padding-top:3px}
+.tl-body h3{font-size:17px;margin-bottom:4px}
+.tl-body p{color:var(--dim)}
+.cards{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card h3{font-size:16px;color:var(--accent);margin-bottom:6px}
+.card p{color:var(--dim);font-size:15px}
+.qs li{margin:8px 0 8px 22px;color:var(--dim)}
+.ai-note{font-size:13px;color:var(--dim);margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+footer{margin-top:60px;color:var(--dim);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+</style></head><body><div class="wrap">
+<div class="hero">
+<h1>The year I shipped.<br><em>Lucky's 2026</em></h1>
+<p>A student, one repo that became an engine, one project I was brave enough to kill, and a month spent asking. This page is my archive of it.</p>
+</div>
+<div class="stats">
+<div class="stat"><b>334</b><span>commits, kavach-engine</span></div>
+<div class="stat"><b>2</b><span>releases shipped</span></div>
+<div class="stat"><b>231</b><span>red-team runs, 3x daily</span></div>
+<div class="stat"><b>~1,200+</b><span>sponsorship emails attempted</span></div>
+<div class="stat"><b>2</b><span>projects launched</span></div>
+</div>
+<h2>Timeline</h2>
+<div class="tl-item"><div class="tl-date">15 Oct 2026</div><div class="tl-body"><h3>kavach-engine goes public</h3><p>Created the kavach-engine repo: an open-source Go inventory-reservation engine for ANY flash sale: e-commerce drops, tickets, hotels, events. Millions of requests, zero double-sells. Posted it on Hacker News the same day.</p></div></div>
+<div class="tl-item"><div class="tl-date">16 Oct 2026</div><div class="tl-body"><h3>v2.1.0 shipped</h3><p>First release one day in, and a launch reel on Instagram.</p></div></div>
+<div class="tl-item"><div class="tl-date">13 Nov 2026</div><div class="tl-body"><h3>v2.2.0: cluster mode</h3><p>Shipped cluster mode with shared rate limits and a shared FIFO waitlist across nodes.</p></div></div>
+<div class="tl-item"><div class="tl-date">15 Nov 2026</div><div class="tl-body"><h3>Tool A ships</h3><p>Built and shipped Tool A, an agentic AI app-builder: plan, generate a full multi-file app on Gemini 2.5 Flash, static smoke, self-fix loop, runtime smoke, then deploy. watsonx as fallback engine.</p></div></div>
+<div class="tl-item"><div class="tl-date">16 Nov 2026</div><div class="tl-body"><h3>Tool A shuts down (by me)</h3><p>Within a day I decided it was not what I wanted, and switched it off myself. Kept the lessons: route to users, not to my own excitement.</p></div></div>
+<div class="tl-item"><div class="tl-date">21 Nov 2026</div><div class="tl-body"><h3>Observation-only monitoring ships</h3><p>Per-identity suspicious-activity monitoring: alert log, webhook, GET /monitor. Alerts only, no auto-blocking, so no genuine user ever gets caught in a false positive.</p></div></div>
+<div class="tl-item"><div class="tl-date">01 Dec 2026</div><div class="tl-body"><h3>AapdaSync begins</h3><p>Started my NASA Space Apps Challenge project AapdaSync: flood-disaster mapping on NASADEM terrain tiles.</p></div></div>
+<div class="tl-item"><div class="tl-date">09 Dec 2026</div><div class="tl-body"><h3>Sentry wired in, first catch the same day</h3><p>Wired Sentry into the live demo. Hours later it caught the first real production failure: a free-tier cloud database auto-pausing and 500ing every /deal page. Root-caused and fixed within the hour.</p></div></div>
+<div class="tl-item"><div class="tl-date">09 Dec 2026</div><div class="tl-body"><h3>Global repositioning</h3><p>Rewrote the repo and docs to speak to a global developer audience: the overselling and race-condition angle leads, nothing India-specific.</p></div></div>
+<div class="tl-item"><div class="tl-date">03 Dec 2026</div><div class="tl-body"><h3>The sponsorship campaign starts</h3><p>A daily email campaign to laptop makers and Indian tech institutes (every IIT, IIIT and NIT, address verified on each site first), asking them to sponsor hardware for open-source work. Up to 50 emails a day, tracked in a sheet.</p></div></div>
+<div class="tl-item"><div class="tl-date">22 Dec 2026</div><div class="tl-body"><h3>Red-team battery, runs 229-231</h3><p>Kept the 3x daily red-team battery going through the holidays: 12 fresh attack angles per run, all green, no new engine bugs.</p></div></div>
+<h2>What 2026 taught me</h2>
+<div class="cards"><div class="card"><h3>Shipping Fast with Kavach</h3><p>This year I built and shipped Kavach, an open-source Go inventory-reservation engine for flash sales, pushing 334 commits as the sole maintainer since October. I managed releases like v2.1.0 and v2.2.0, which added cluster mode with shared rate limits and a shared FIFO waitlist.</p></div>
+<div class="card"><h3>Killing Tool A</h3><p>I shipped an agentic AI app-builder powered by Gemini 2.5 Flash with a watsonx fallback in mid-November, but quickly realized it wasn't what I wanted and shut it down within days. Even though I killed it, I kept the valuable lessons learned from the process.</p></div>
+<div class="card"><h3>Defending What You Built</h3><p>To keep Kavach secure, I run a red-team battery against the engine three times daily, reaching run 231 by the end of December. When I wired up Sentry monitoring on December 9, it immediately caught a cloud database auto-pausing on a free tier, which I fixed within the hour.</p></div>
+<div class="card"><h3>Asking for Support</h3><p>Over the last month as a student in India, I ran a daily email campaign sending up to 50 emails a day to laptop makers and Indian tech institutes. I asked them to sponsor hardware for my open-source work, pushing past the discomfort of reaching out.</p></div></div>
+<p class="ai-note">These reflections were generated by Gemini 2.5 Flash via Gemini API from my real milestone log (milestones.json in this repo). Regenerated monthly by a GitHub Action that calls the Gemini API with the same facts, so the archive stays honest.</p>
+<h2>Questions for 2027</h2>
+<ul class="qs"><li>Will I keep building high-throughput backend engines like Kavach, or will my focus shift entirely to AI tools?</li><li>How will the lessons from shutting down Tool A change how I evaluate future app ideas before I ship them?</li><li>Can I turn my daily hardware sponsorship outreach into actual partnerships next year?</li><li>Will AapdaSync and my disaster-mapping work for the NASA Space Apps Challenge evolve into a larger project?</li></ul>
+<footer>
+Built as a submission for the <a href="https://dev.to/challenges/new-year-2026-12-30">DEV New Year Challenge</a>, Best Use of Google AI category.<br>
+Code: <a href="https://github.com/l72683876-beep/kavach-engine">github.com/l72683876-beep/kavach-engine</a> &middot; Live demo: <a href="https://kavach-live.onrender.com">kavach-live.onrender.com</a>
+</footer>
+</div></body></html>

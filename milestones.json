@@ -1,0 +1,25 @@
+{
+  "name": "Lucky",
+  "role": "Student and open-source developer, India",
+  "stats": {
+    "commits_kavach_engine": 334,
+    "releases": ["v2.1.0 (Oct 16, 2026)", "v2.2.0 (Nov 13, 2026)"],
+    "redteam_runs": 231,
+    "redteam_cadence": "3x daily",
+    "repos_shipped": 2,
+    "campaign_daily_emails": "up to 50"
+  },
+  "timeline": [
+    {"date": "2026-10-15", "title": "kavach-engine goes public", "text": "Created the kavach-engine repo: an open-source Go inventory-reservation engine for ANY flash sale: e-commerce drops, tickets, hotels, events. Millions of requests, zero double-sells. Posted it on Hacker News the same day."},
+    {"date": "2026-10-16", "title": "v2.1.0 shipped", "text": "First release one day in, and a launch reel on Instagram."},
+    {"date": "2026-11-13", "title": "v2.2.0: cluster mode", "text": "Shipped cluster mode with shared rate limits and a shared FIFO waitlist across nodes."},
+    {"date": "2026-11-15", "title": "Tool A ships", "text": "Built and shipped Tool A, an agentic AI app-builder: plan, generate a full multi-file app on Gemini 2.5 Flash, static smoke, self-fix loop, runtime smoke, then deploy. watsonx as fallback engine."},
+    {"date": "2026-11-16", "title": "Tool A shuts down (by me)", "text": "Within a day I decided it was not what I wanted, and switched it off myself. Kept the lessons: route to users, not to my own excitement."},
+    {"date": "2026-11-21", "title": "Observation-only monitoring ships", "text": "Per-identity suspicious-activity monitoring: alert log, webhook, GET /monitor. Alerts only, no auto-blocking, so no genuine user ever gets caught in a false positive."},
+    {"date": "2026-12-01", "title": "AapdaSync begins", "text": "Started my NASA Space Apps Challenge project AapdaSync: flood-disaster mapping on NASADEM terrain tiles."},
+    {"date": "2026-12-09", "title": "Sentry wired in, first catch the same day", "text": "Wired Sentry into the live demo. Hours later it caught the first real production failure: a free-tier cloud database auto-pausing and 500ing every /deal page. Root-caused and fixed within the hour."},
+    {"date": "2026-12-09", "title": "Global repositioning", "text": "Rewrote the repo and docs to speak to a global developer audience: the overselling and race-condition angle leads, nothing India-specific."},
+    {"date": "2026-12-03", "title": "The sponsorship campaign starts", "text": "A daily email campaign to laptop makers and Indian tech institutes (every IIT, IIIT and NIT, address verified on each site first), asking them to sponsor hardware for open-source work. Up to 50 emails a day, tracked in a sheet."},
+    {"date": "2026-12-22", "title": "Red-team battery, runs 229-231", "text": "Kept the 3x daily red-team battery going through the holidays: 12 fresh attack angles per run, all green, no new engine bugs."}
+  ]
+}

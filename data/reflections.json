@@ -1,0 +1,16 @@
+{
+  "generator": "Gemini 2.5 Flash via Gemini API",
+  "generated_on": "2026-12-31",
+  "reflections": [
+    {"title": "Shipping Fast with Kavach", "text": "This year I built and shipped Kavach, an open-source Go inventory-reservation engine for flash sales, pushing 334 commits as the sole maintainer since October. I managed releases like v2.1.0 and v2.2.0, which added cluster mode with shared rate limits and a shared FIFO waitlist."},
+    {"title": "Killing Tool A", "text": "I shipped an agentic AI app-builder powered by Gemini 2.5 Flash with a watsonx fallback in mid-November, but quickly realized it wasn't what I wanted and shut it down within days. Even though I killed it, I kept the valuable lessons learned from the process."},
+    {"title": "Defending What You Built", "text": "To keep Kavach secure, I run a red-team battery against the engine three times daily, reaching run 231 by the end of December. When I wired up Sentry monitoring on December 9, it immediately caught a cloud database auto-pausing on a free tier, which I fixed within the hour."},
+    {"title": "Asking for Support", "text": "Over the last month as a student in India, I ran a daily email campaign sending up to 50 emails a day to laptop makers and Indian tech institutes. I asked them to sponsor hardware for my open-source work, pushing past the discomfort of reaching out."}
+  ],
+  "questions": [
+    "Will I keep building high-throughput backend engines like Kavach, or will my focus shift entirely to AI tools?",
+    "How will the lessons from shutting down Tool A change how I evaluate future app ideas before I ship them?",
+    "Can I turn my daily hardware sponsorship outreach into actual partnerships next year?",
+    "Will AapdaSync and my disaster-mapping work for the NASA Space Apps Challenge evolve into a larger project?"
+  ]
+}
